@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.prerender/
+.vercel/
+.wrangler/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
