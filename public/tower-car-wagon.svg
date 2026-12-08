@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Southern Railway Tower Car Wagon project artwork</title>
+  <desc id="desc">A technical illustration of a railway tower car wagon.</desc>
+  <rect width="1200" height="800" fill="#17130f"/>
+  <rect y="610" width="1200" height="190" fill="#29231d"/>
+  <g stroke="#bdb5ab" stroke-width="8" opacity=".7">
+    <line x1="0" y1="650" x2="1200" y2="650"/>
+    <line x1="0" y1="750" x2="1200" y2="750"/>
+  </g>
+  <g stroke="#ff8a3d" stroke-width="12">
+    <line x1="80" y1="400" x2="1120" y2="400"/>
+    <line x1="160" y1="400" x2="160" y2="130"/>
+    <line x1="1040" y1="400" x2="1040" y2="130"/>
+  </g>
+  <g fill="#201a15" stroke="#f2ede6" stroke-width="5">
+    <rect x="250" y="430" width="700" height="180" rx="18"/>
+    <rect x="360" y="300" width="460" height="150" rx="12"/>
+    <rect x="430" y="210" width="320" height="100" rx="10"/>
+  </g>
+  <rect x="480" y="235" width="220" height="50" rx="8" fill="#ff8a3d"/>
+  <g fill="#17130f" stroke="#ff8a3d" stroke-width="8">
+    <circle cx="390" cy="610" r="58"/>
+    <circle cx="810" cy="610" r="58"/>
+  </g>
+  <g fill="#bdb5ab">
+    <rect x="390" y="452" width="420" height="18" rx="9"/>
+    <rect x="390" y="500" width="300" height="18" rx="9"/>
+  </g>
+  <text x="600" y="100" text-anchor="middle" fill="#f2ede6" font-family="monospace" font-size="38">TOWER CAR WAGON</text>
+  <text x="600" y="145" text-anchor="middle" fill="#ff8a3d" font-family="monospace" font-size="24">SOUTHERN RAILWAY / OHE</text>
+</svg>

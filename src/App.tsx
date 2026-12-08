@@ -657,7 +657,9 @@ function Work() {
     <section id="projects" className="work-section">
       <div className="section-top">
         <span>/ 02 SELECTED WORK</span>
-        <span>03 PROJECTS / SOURCE AVAILABLE</span>
+        <span>
+          {String(projects.length).padStart(2, '0')} PROJECTS / SOURCE AVAILABLE
+        </span>
       </div>
       <h2>
         <Decode text="SOURCE FILES" />
@@ -666,8 +668,8 @@ function Work() {
         <div className={dir < 0 ? 'reverse' : ''}>
           {Array.from({ length: 2 }, (_, i) => (
             <span key={i}>
-              MYML STUDIO / PATEX / ADB STUDENT PORTFOLIO / PYTHON / REACT /
-              OPEN SOURCE /{' '}
+              COMPLAINT HUB / TOWER CAR WAGON / MYML STUDIO / PATEX / ADB
+              STUDENT PORTFOLIO / OPEN SOURCE /{' '}
             </span>
           ))}
         </div>
@@ -773,6 +775,7 @@ function Work() {
             <div>
               <h3>{p.title}</h3>
               <p>{p.description}</p>
+              {p.visibility && <p className="fine-print">{p.visibility}</p>}
               <div className="tags">
                 {p.technologies.map((t) => (
                   <span key={t}>{t}</span>
@@ -796,6 +799,9 @@ function Work() {
             Public frontend screenshot. Any figures shown are example interface
             data, not measured outcomes.
           </p>
+          {project.visibility && (
+            <p className="fine-print">{project.visibility}</p>
+          )}
           <p>{project.description}</p>
           <p>{project.detail}</p>
           <div className="tags">

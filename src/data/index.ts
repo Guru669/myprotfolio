@@ -38,6 +38,27 @@ export const skills: Skill[] = Object.entries(groups).flatMap(
 );
 export const projects: Project[] = [
   {
+    id: 'complaint-hub',
+    screenshot: '/complaint-hub.svg',
+    title: 'Complaint Hub',
+    description:
+      'A web-based complaint management system for submitting complaints and tracking their status efficiently.',
+    technologies: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+    detail:
+      'Complaint Hub provides an organized platform for maintaining complaint records, enabling administrators to review and resolve reported issues while keeping users informed through a simple, transparent interface.',
+  },
+  {
+    id: 'tower-car-wagon',
+    screenshot: '/tower-car-wagon.svg',
+    title: 'Southern Railway - Tower Car Wagon',
+    description:
+      'A railway engineering project exploring the Tower Car Wagon used in electrification and overhead equipment maintenance.',
+    technologies: ['Railway Engineering', 'OHE Maintenance', 'Electrification'],
+    visibility: 'Domain project',
+    detail:
+      'The project focuses on the role of the Tower Car Wagon in supporting railway electrical infrastructure, facilitating maintenance activities, and ensuring safe and efficient railway operations.',
+  },
+  {
     id: 'myml',
     screenshot: '/media/myml.webp',
     repoUrl: 'https://github.com/guru669/MYML-',
