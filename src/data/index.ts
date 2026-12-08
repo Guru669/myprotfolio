@@ -39,7 +39,7 @@ export const skills: Skill[] = Object.entries(groups).flatMap(
 export const projects: Project[] = [
   {
     id: 'complaint-hub',
-    screenshot: '/complaint-hub.svg',
+    screenshot: '/media/complaint-hub.png',
     title: 'Complaint Hub',
     description:
       'A web-based complaint management system for submitting complaints and tracking their status efficiently.',
@@ -49,7 +49,7 @@ export const projects: Project[] = [
   },
   {
     id: 'tower-car-wagon',
-    screenshot: '/tower-car-wagon.svg',
+    screenshot: '/media/tower-car-wagon.png',
     title: 'Southern Railway - Tower Car Wagon',
     description:
       'A railway engineering project exploring the Tower Car Wagon used in electrification and overhead equipment maintenance.',

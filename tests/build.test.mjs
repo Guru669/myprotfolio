@@ -26,8 +26,8 @@ test('all required project and CRT assets are included', async () => {
     'media/myml.webp',
     'media/patex.webp',
     'media/adb.webp',
-    'complaint-hub.svg',
-    'tower-car-wagon.svg',
+    'media/complaint-hub.png',
+    'media/tower-car-wagon.png',
   ]) {
     assert.ok(
       (await stat(join('dist', file))).size > 0,
